@@ -1,0 +1,246 @@
+!DOCTYPE html>
+<html lang="so">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Football Matches</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      display: flex;
+      background: #0f172a;
+      color: #fff;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 220px;
+      background: #020617;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .sidebar h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #38bdf8;
+    }
+
+    .sidebar a {
+      display: block;
+      padding: 12px;
+      margin-bottom: 10px;
+      text-decoration: none;
+      color: #cbd5f5;
+      border-radius: 6px;
+    }
+
+    .sidebar a:hover,
+    .sidebar a.active {
+      background: #2563eb;
+      color: #fff;
+    }
+
+    /* Content */
+    .content {
+      flex: 1;
+      padding: 30px;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: #94a3b8;
+      margin-bottom: 25px;
+    }
+
+    /* League Filter */
+    .filters {
+      margin-bottom: 25px;
+    }
+
+    .filters span {
+      padding: 8px 15px;
+      background: #020617;
+      margin-right: 10px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .filters span:hover {
+      background: #2563eb;
+    }
+
+    /* Matches */
+    .matches {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
+    }
+
+    .match-card {
+      background: #020617;
+      padding: 20px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+      transition: transform 0.3s;
+      position: relative;
+    }
+
+    .match-card:hover {
+      transform: scale(1.03);
+    }
+
+    /* LIVE Badge */
+    .live {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: red;
+      padding: 4px 8px;
+      font-size: 12px;
+      border-radius: 5px;
+    }
+
+    /* Top Match */
+    .top {
+      border: 2px solid gold;
+    }
+
+    /* Teams */
+    .team {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100px;
+    }
+
+    .team img {
+      width: 60px;
+      height: 60px;
+      margin-bottom: 8px;
+    }
+
+    .team span {
+      font-size: 14px;
+      text-align: center;
+    }
+
+    .vs {
+      text-align: center;
+    }
+
+    .vs p {
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .vs span {
+      font-size: 14px;
+      color: #38bdf8;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Sidebar -->
+  <nav class="sidebar">
+    <h2>⚽ Football</h2>
+    <a href="index.html">Home</a>
+    <a href="players.html">Players</a>
+    <a href="matches.html" class="active">Matches</a>
+    <a href="about.html">About Us</a>
+  </nav>
+
+  <!-- Content -->
+  <div class="content">
+    <h1>⚽ Football Matches</h1>
+    <p class="subtitle">Kulamada ugu waa-weyn ee maanta & kuwa soo socda</p>
+
+    <!-- Filters -->
+    <div class="filters">
+      <span>Premier League</span>
+      
+      <span>La Liga</span>
+      
+      <span>Champions League</span>
+    </div>
+
+    <!-- Matches -->
+    <div class="matches">
+
+      <!-- Match 1 -->
+      <div class="match-card top">
+      
+
+        <div class="team">
+          <img src="https://upload.wikimedia.org/wikipedia/en/5/56/Real_Madrid_CF.svg">
+          <span>Real Madrid</span>
+        </div>
+
+        <div class="vs">
+          <p>VS</p>
+          <span>TBD</span>
+        </div>
+
+        <div class="team">
+          <img src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg">
+          <span>Barcelona</span>
+        </div>
+      </div>
+
+      <!-- Match 2 -->
+      <div class="match-card">
+        <div class="team">
+          <img src="https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg">
+          <span>Man United</span>
+        </div>
+
+        <div class="vs">
+          <p>VS</p>
+          <span>TBD</span>
+        </div>
+
+        <div class="team">
+          <img src="https://upload.wikimedia.org/wikipedia/en/5/53/Arsenal_FC.svg">
+          <span>Arsenal</span>
+        </div>
+      </div>
+
+      <!-- Match 3 -->
+      <div class="match-card">
+        <div class="team">
+          <img src="https://upload.wikimedia.org/wikipedia/en/0/0c/Liverpool_FC.svg">
+          <span>Liverpool</span>
+        </div>
+
+        <div class="vs">
+          <p>VS</p>
+          <span>TBD</span>
+        </div>
+
+        <div class="team">
+          <img src="https://upload.wikimedia.org/wikipedia/en/e/eb/Manchester_City_FC_badge.svg">
+          <span>Man City</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

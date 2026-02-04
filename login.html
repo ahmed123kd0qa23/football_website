@@ -1,0 +1,120 @@
+DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login / Register</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: white;
+  }
+
+  .auth-box {
+    background: #fff;
+    color: #000;
+    padding: 25px;
+    border-radius: 12px;
+    width: 320px;
+    text-align: center;
+  }
+
+  .auth-box input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+  }
+
+  .auth-box button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 10px;
+    transition: 0.3s;
+  }
+
+  .login-btn { background: #3498db; color: #fff; }
+  .register-btn { background: #1abc9c; color: #000; }
+
+  .hidden { display: none; }
+  .toggle a { color: #3498db; text-decoration: none; font-weight: bold; }
+</style>
+</head>
+<body>
+
+<div class="auth-box">
+  <!-- Login -->
+  <div id="loginDiv">
+    <h2>Login</h2>
+    <input type="text" id="loginName" placeholder="Name">
+    <input type="password" id="loginPass" placeholder="Password">
+    <button class="login-btn" id="loginBtn">Login</button>
+    <p class="toggle">Don't have account? <a href="#" id="showRegister">Register</a></p>
+  </div>
+
+  <!-- Register -->
+  <div id="registerDiv" class="hidden">
+    <h2>Register</h2>
+    <input type="text" id="regName" placeholder="Name">
+    <input type="password" id="regPass" placeholder="Password">
+    <button class="register-btn" id="registerBtn">Register</button>
+    <p class="toggle">Already have account? <a href="#" id="showLogin">Login</a></p>
+  </div>
+</div>
+
+<script>
+  // Toggle forms
+  const loginDiv = document.getElementById('loginDiv');
+  const registerDiv = document.getElementById('registerDiv');
+  document.getElementById('showRegister').addEventListener('click', e=>{
+    e.preventDefault();
+    loginDiv.classList.add('hidden');
+    registerDiv.classList.remove('hidden');
+  });
+  document.getElementById('showLogin').addEventListener('click', e=>{
+    e.preventDefault();
+    registerDiv.classList.add('hidden');
+    loginDiv.classList.remove('hidden');
+  });
+
+  // Register JS
+  document.getElementById('registerBtn').addEventListener('click', ()=>{
+    const name = document.getElementById('regName').value;
+    const pass = document.getElementById('regPass').value;
+    if(name && pass){
+      alert(`Registration Successful! Welcome ${name}`);
+      document.getElementById('regName').value='';
+      document.getElementById('regPass').value='';
+      // auto switch to login
+      registerDiv.classList.add('hidden');
+      loginDiv.classList.remove('hidden');
+    } else {
+      alert('Please fill all fields');
+    }
+  });
+
+  // Login JS
+  document.getElementById('loginBtn').addEventListener('click', ()=>{
+    const name = document.getElementById('loginName').value;
+    const pass = document.getElementById('loginPass').value;
+    if(name && pass){
+      alert(`Login Successful!`);
+      window.location.href = 'home.html'; // redirect to home
+    } else {
+      alert('Enter both name and password');
+    }
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #5b03f1, #000000, #240345);
+  color: #067bf8;
+  min-height: 100vh;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Qoraalka kore */
+body::before {
+  display: block;
+  font-size: 18px;
+  margin-bottom: 25px;
+  color: #141314;
+}
+
+/* Cinwaannada */
+h1 {
+  background: #05f509;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  color: #000;
+}
+
+h2 {
+  background: #3498db;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+h3 {
+  background: #e67e22;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+/* Paragraph */
+p {
+  font-size: 17px;
+  margin: 10px 0;
+  color: #080808;
+}
+
+/* Hover effects */
+h1:hover,
+h2:hover,
+h3:hover {
+  transform: scale(1.03);
+  transition: 0.3s ease;
+}
+button
+{
+  background: linear-gradient(135deg, #11FFF8, #203a43, #2c5364);
+  color: #cf09ed;
+  min-height: 4vh;
+  padding: 5px;
+  text-align:center
+}
+/* Login & Register section */
+.auth {
+  margin-top: 30px;
+}
+
+/* Login button */
+.login-btn {
+  background-color: #1abc9c;
+  color: #f1ecec;
+  border: none;
+  padding: 14px 40px;
+  font-size: 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: #16a085;
+  transform: scale(1.05);
+}
+
+/* Register text */
+.register-text {
+  margin-top: 15px;
+  font-size: 15px;
+  color: #ddd;
+}
+
+.register-text a {
+  color: #1abc9c;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.register-text a:hover {
+  text-decoration: underline;
+}
